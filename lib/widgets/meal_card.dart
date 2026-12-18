@@ -35,7 +35,7 @@ class _MealCardState extends State<MealCard> {
                         fit: BoxFit.cover,
                         errorBuilder: (_, __, ___) => const ColoredBox(
                             color: Color(0xFFF1E4DA),
-                            child: Icon(Icons.restaurant, size: 42))),
+                            child: Icon(Icons.broken_image, size: 42))),
                     Positioned(
                         right: 6,
                         top: 6,

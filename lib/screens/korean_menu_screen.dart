@@ -231,14 +231,14 @@ class _MenuCard extends StatelessWidget {
                 child: item.imageUrl == null
                     ? const ColoredBox(
                         color: Color(0xFFF3E1D5),
-                        child: Icon(Icons.restaurant, size: 40),
+                        child: Icon(Icons.broken_image, size: 40),
                       )
                     : Image.network(
                         item.imageUrl!,
                         fit: BoxFit.cover,
                         errorBuilder: (_, __, ___) => const ColoredBox(
                           color: Color(0xFFF3E1D5),
-                          child: Icon(Icons.restaurant, size: 40),
+                          child: Icon(Icons.broken_image, size: 40),
                         ),
                       ),
               ),
@@ -302,7 +302,7 @@ class KoreanRecipeDetailScreen extends StatelessWidget {
                     fit: BoxFit.cover,
                     errorBuilder: (_, __, ___) => const ColoredBox(
                       color: Color(0xFFF3E1D5),
-                      child: Icon(Icons.restaurant, size: 64),
+                      child: Icon(Icons.broken_image, size: 64),
                     ),
                   ),
                 ),

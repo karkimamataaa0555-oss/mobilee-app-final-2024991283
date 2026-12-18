@@ -45,7 +45,7 @@ class _MealDetailScreenState extends State<MealDetailScreen> {
                         child: Image.network(meal.thumbnail,
                             fit: BoxFit.cover,
                             errorBuilder: (_, __, ___) =>
-                                const Icon(Icons.restaurant, size: 64))),
+                                const Icon(Icons.broken_image, size: 64))),
                     Padding(
                         padding: const EdgeInsets.fromLTRB(18, 18, 18, 8),
                         child: Text(meal.name,
